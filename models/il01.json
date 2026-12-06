@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "name": "IL01 · Base Ynova",
+  "version": 1,
+  "fields": {
+    "estrutura": {
+      "column": "B",
+      "header": "COD. EST.",
+      "required": true
+    },
+    "tag": {
+      "column": "C",
+      "header": "TAG SAP",
+      "required": true
+    },
+    "descricao": {
+      "column": "D",
+      "header": "DESCRIÇÃO",
+      "required": true
+    },
+    "ordenacao": {
+      "column": "E",
+      "header": "CAMPO ORD.",
+      "required": false
+    },
+    "ct_local": {
+      "column": "F",
+      "header": "CENTRO TRAB. RESP.",
+      "required": false
+    },
+    "custo": {
+      "column": "G",
+      "header": "CENTRO DE CUSTO",
+      "required": false
+    },
+    "grupo": {
+      "column": "H",
+      "header": "GRUPO",
+      "required": false
+    },
+    "ct_responsavel": {
+      "column": "I",
+      "header": "CENTRO TRAB. RESP.",
+      "required": false
+    }
+  },
+  "steps": {
+    "lookup": [],
+    "open": [],
+    "fill": [],
+    "discard": []
+  },
+  "session": "",
+  "busy": "",
+  "found": "",
+  "missing": "",
+  "result_tag": "",
+  "save": "",
+  "discarded": "",
+  "success": "",
+  "warning": ""
+}
